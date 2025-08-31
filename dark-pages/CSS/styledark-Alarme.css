@@ -93,3 +93,8 @@ footer{
     
 }
 
+@media (max-width: 428px){
+    .options {
+    background: black;
+}
+}

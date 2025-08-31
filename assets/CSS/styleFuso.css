@@ -142,7 +142,8 @@ footer{
     flex-direction: row;
     justify-content: space-around;
     gap: 100px;
-    margin-left: 35%;
+    margin-left: -100%;
+    margin-right: 30%;
 }
 
 .image-clock{
