@@ -163,3 +163,79 @@ footer{
     color: inherit;
     text-decoration: none;
 }
+
+/* MEDIA QUARE */
+
+
+@media (max-width: 428px){
+.title{
+    margin-left: 20%;
+}
+
+.button.mobile {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 12;
+}
+
+.button.mobile::before {
+    content: "+";
+    color: white;
+    font-size: 2rem;
+    transition: transform 0.3s;
+}
+
+.options {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    padding: 15px;
+    display: none; 
+    flex-direction: column;
+    gap: 15px;
+    z-index: 11;
+}
+
+.options a {
+    margin-right: -20px;
+    padding: 0 10px 0;
+}
+
+/* Quando o checkbox está marcado, mostra o menu */
+#menu-toggle:checked ~ .options {
+    display: flex;
+}
+
+/* E anima o + para virar um X */
+#menu-toggle:checked + .button.mobile::before {
+    content: "×";
+    transform: rotate(180deg);
+}
+
+}
+
+@media (min-width: 428px) and (max-width: 820px){
+    .options{
+    margin-left: 10%;
+    gap: 50px;
+    }
+}
+
+@media (min-width: 820px) and (max-width: 1300px){
+   .options{
+    margin-left: 20%;
+    margin-right: 100%;
+    }
+}
